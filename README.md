@@ -14,3 +14,7 @@ python3 main.py
 The recipe names the broth, its seasoning, the noodle timing and the
 toppings, and ends on its trick: a yolk whisked into the hot broth
 off the heat, which turns it silky without curdling.
+
+Serving note: warm the bowl first, add the yolk only after the broth
+comes off the boil, and eat immediately — the emulsion that gives the
+broth its silkiness breaks as it cools.

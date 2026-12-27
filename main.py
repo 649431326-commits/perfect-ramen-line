@@ -14,9 +14,15 @@ LINE = (
 )
 
 
+def validate(line: str) -> None:
+    """Guard the bounty rules: one line, 1-200 characters, no padding."""
+    assert 1 <= len(line) <= 200, f"recipe is {len(line)} chars, limit is 200"
+    assert "\n" not in line, "recipe must be a single line"
+    assert line == line.strip(), "recipe must not have surrounding whitespace"
+
+
 def main() -> int:
-    assert 1 <= len(LINE) <= 200, len(LINE)
-    assert "\n" not in LINE
+    validate(LINE)
     try:
         os.makedirs("/output", exist_ok=True)
         with open("/output/entry.txt", "w", encoding="utf-8") as fh:
